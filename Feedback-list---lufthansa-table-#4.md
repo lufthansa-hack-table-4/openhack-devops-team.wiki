@@ -1,4 +1,4 @@
-Welcome to the openhack-devops-team wiki!
+
 
 1. Feedback one
 You can't create docker pipeline in DevOps when you choose GitHub connection - you need to use 'other git' and then github
